@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 st.set_page_config(
-    page_title="Smart Stock Predictor",
+    page_title="Smart Stock Price Predictor",
     page_icon="📈",
     layout="wide"
 )
@@ -125,7 +125,7 @@ html, body, [class*="css"] {
 
 st.markdown("""
 <div class="header-box">
-<div class="header-title">📈 Smart Stock Predictor</div>
+<div class="header-title">📈 Smart Stock Price Predictor</div>
 <div class="header-sub">Live Market Data • AI Prediction • Professional Analytics</div>
 </div>
 """, unsafe_allow_html=True)
@@ -272,4 +272,4 @@ if st.button("🚀 Search & Predict"):
                 st.warning("⚠️ Chart data not sufficient")
 
 
-st.markdown("<div class='footer'> @2026 Copyright Made By Manvender Singh & Pranav Sharma using Streamlit + Machine Learning concepts</div>", unsafe_allow_html=True)
+st.markdown("<div class='footer'> @2026 Copyright Made By Karan Singh using Streamlit + AI-ML Concepts</div>", unsafe_allow_html=True)
