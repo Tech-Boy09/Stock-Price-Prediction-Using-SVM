@@ -272,4 +272,4 @@ if st.button("🚀 Search & Predict"):
                 st.warning("⚠️ Chart data not sufficient")
 
 
-st.markdown("<div class='footer'> @2026 Copyright Made By Manvender Singh using Streamlit + AI-ML Concepts</div>", unsafe_allow_html=True)
+st.markdown("<div class='footer'> @2026 Copyright Made By Karan Singh using Streamlit + AI-ML Concepts</div>", unsafe_allow_html=True)
